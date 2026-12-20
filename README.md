@@ -45,6 +45,8 @@ geographic distribution.
 
 -   `Super market sales.pdf` --- exported dashboard preview.
 -   `README.md` --- project documentation.
+-   'super market sales.pbix' --- to veiw a dashboard
+  
 
 ## Notes
 
